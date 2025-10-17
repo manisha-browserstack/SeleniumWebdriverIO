@@ -1,0 +1,168 @@
+[90m2025-10-07T09:51:59.171Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m BrowserStack service started with id: e9c3d226-27f9-4abc-b9c2-dcb4f72a15d8
+[90m2025-10-07T09:51:59.171Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m _options data: {}
+[90m2025-10-07T09:51:59.171Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m webdriver capabilities data: [{"browserName":"chrome","browserVersion":"latest","bstack:options":{"os":"Windows","osVersion":"11","local":"false"}}]
+[90m2025-10-07T09:51:59.171Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m _config data: {"rootDir":"/Users/manishasardar/Downloads/SeleniumWebdriverIO","specs":["./test/**/*.test.js"],"suites":{},"exclude":[],"logLevel":"info","logLevels":{},"groupLogsByTestSpec":false,"excludeDriverLogs":[],"bail":0,"waitforInterval":500,"waitforTimeout":5000,"framework":"mocha","reporters":["spec"],"services":["browserstack"],"maxInstances":1,"maxInstancesPerCapability":100,"injectGlobals":true,"filesToWatch":[],"connectionRetryTimeout":120000,"connectionRetryCount":3,"execArgv":[],"runnerEnv":{"FORCE_COLOR":1},"runner":"local","shard":{"current":1,"total":1},"specFileRetries":0,"specFileRetriesDelay":0,"specFileRetriesDeferred":false,"reporterSyncInterval":100,"reporterSyncTimeout":5000,"cucumberFeaturesWithLineNumbers":[],"autoCompileOpts":{"autoCompile":true,"tsNodeOpts":{"transpileOnly":true},"babelOpts":{}},"mochaOpts":{"timeout":60000,"ui":"bdd"},"jasmineOpts":{"defaultTimeoutInterval":10000},"cucumberOpts":{"timeout":10000},"onPrepare":[],"onWorkerStart":[],"onWorkerEnd":[],"before":[],"beforeSession":[],"beforeSuite":[],"beforeHook":[],"beforeTest":[],"beforeCommand":[],"afterCommand":[],"afterTest":[],"afterHook":[],"afterSuite":[],"afterSession":[],"after":[],"onComplete":[],"onReload":[],"beforeAssertion":[],"afterAssertion":[],"beforeFeature":[],"beforeScenario":[],"beforeStep":[],"afterStep":[],"afterScenario":[],"afterFeature":[],"_":["run","run"],"$0":"/Users/manishasardar/Downloads/SeleniumWebdriverIO/node_modules/.bin/wdio","config-path":"wdio.conf.js","user":"manishasardar_HBC0EW","key":"9EPg5LWmsfP6VNDNXBjp"}
+[90m2025-10-07T09:51:59.173Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Sending SDK event with data {
+  userName: '[REDACTED]',
+  accessKey: '[REDACTED]',
+  event_type: 'SDKTestAttempted',
+  detectedFramework: 'WebdriverIO-mocha',
+  event_properties: {
+    sdkRunId: 'e9c3d226-27f9-4abc-b9c2-dcb4f72a15d8',
+    testhub_uuid: undefined,
+    language_framework: 'WebdriverIO_mocha',
+    referrer: 'WebdriverIO-mocha/9.19.2',
+    language: 'WebdriverIO',
+    languageVersion: 'v22.19.0',
+    buildName: 'undefined',
+    buildIdentifier: 'undefined',
+    os: 'Darwin',
+    hostname: 'ManishaSardar-G99PW69NG0',
+    productMap: {
+      observability: true,
+      accessibility: null,
+      percy: false,
+      automate: true,
+      app_automate: false
+    },
+    product: [ 'observability', 'automate' ],
+    framework: 'mocha'
+  }
+}
+[90m2025-10-07T09:51:59.685Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Funnel Event Response: "{\"message\":\"SDK Event recorded successfully\"}"
+[90m2025-10-07T09:51:59.685Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Funnel event success
+[90m2025-10-07T09:51:59.685Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m app is not defined in browserstack-service config, skipping ...
+[90m2025-10-07T09:51:59.686Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Sending launch start event
+[90m2025-10-07T09:52:02.224Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m [Start_Build] Success response: {"observability":{"success":true,"options":{"allow_screenshots":true},"code":null,"errors":null,"error_trace_id":null},"accessibility":null,"automate":{"success":true,"options":{"allow_screenshots":true},"code":null,"errors":null,"error_trace_id":null},"turboscale":null,"build_hashed_id":"vpqeelustmetsp39yd7b66i9cyfgxx7gvpccmdfw","jwt":"eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJicm93c2Vyc3RhY2tfb2IiLCJzdWIiOiIxMDA2NjIxNyIsImdyb3VwX2lkIjoyLCJ1c2VyX2lkIjoxMDA2NjIxNywiYnVpbGRfaGFzaGVkX2lkIjoidnBxZWVsdXN0bWV0c3AzOXlkN2I2Nmk5Y3lmZ3h4N2d2cGNjbWRmdyIsInByb2plY3RfbmFtZSI6IkRlZmF1bHQgUHJvamVjdCIsImhvb2tfYXNfdGVzdCI6IjEiLCJidWlsZF9uYW1lIjoiU2VsZW5pdW1XZWJkcml2ZXJJTyIsInByb2R1Y3RfbWFwIjoie1wib2JzZXJ2YWJpbGl0eVwiOnRydWUsXCJhdXRvbWF0ZVwiOnRydWUsXCJjYWRcIjp0cnVlLFwibm9uU0RLXCI6ZmFsc2UsXCJhY2Nlc3NpYmlsaXR5QXV0b0VuYWJsZWRcIjp0cnVlLFwib3JpZ2luRnJvbVByb2R1Y3RNYXBcIjpcIkF1dG9tYXRlXCIsXCJic3RhY2tBdXRvbWF0aW9uXCI6dHJ1ZX0iLCJncnJfcmVnaW9uIjoiIiwiaXNfbG93X3ZvbHVtZSI6ZmFsc2UsImlzX2xjbmNfZXZlbnQiOmZhbHNlLCJzaWduaW5nX2tleV9oYXNoIjoiMzdjMTEzMWU0YjJlNzQzYzc2NmUxZDcwYmY1ZjJiNTdkYzY5YjE5NWQzMDBlMzJhZThkMDIzMTIwYTRhNmQ5NyIsImlhdCI6MTc1OTgzMDcyMiwiZXhwIjoxNzYwMTc2MzIyfQ.YEfdYALDjH6nshxrdOZFIAvNF7ry1huqAfbKDkjoMtA","discard_build":null,"app_automate":null}
+[90m2025-10-07T09:52:02.224Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Testhub started with id: vpqeelustmetsp39yd7b66i9cyfgxx7gvpccmdfw
+[90m2025-10-07T09:52:02.226Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m browserstackLocal is not enabled - skipping...
+[90m2025-10-07T09:52:10.583Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Skipping method: Console, exists: true, type: function
+[90m2025-10-07T09:52:10.657Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Requesting Browserstack session URL at https://api.browserstack.com/automate/sessions/3ca32f9b8d4ab77b99ae1f8daf13877a09594012.json
+[90m2025-10-07T09:52:11.205Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Windows 11 chrome latest session: https://automate.browserstack.com/builds/3a64698ec043dfae970510c50736c6e275d495dd/sessions/3ca32f9b8d4ab77b99ae1f8daf13877a09594012
+[90m2025-10-07T09:52:11.209Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Update job with sessionId 3ca32f9b8d4ab77b99ae1f8daf13877a09594012
+[90m2025-10-07T09:52:11.209Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Updating Browserstack session at https://api.browserstack.com/automate/sessions/3ca32f9b8d4ab77b99ae1f8daf13877a09594012.json with request body: 
+[90m2025-10-07T09:52:11.673Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Update job with sessionId 3ca32f9b8d4ab77b99ae1f8daf13877a09594012
+[90m2025-10-07T09:52:11.673Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Updating Browserstack session at https://api.browserstack.com/automate/sessions/3ca32f9b8d4ab77b99ae1f8daf13877a09594012.json with request body: 
+[90m2025-10-07T09:52:12.204Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Driver capabilities used for integration object: {"acceptInsecureCerts":false,"browserName":"chrome","browserVersion":"141.0.7390.55","chrome":{"chromedriverVersion":"141.0.7390.54 (b95610d5c4a562d9cd834bc0a098d3316e2f533f-refs/branch-heads/7390@{#2013})","userDataDir":"C:\\Windows\\proxy\\scoped_dir10212_1109929086"},"fedcm:accounts":true,"goog:chromeOptions":{"debuggerAddress":"localhost:7826"},"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true,"webdriver.remote.sessionid":"3ca32f9b8d4ab77b99ae1f8daf13877a09594012"}
+[90m2025-10-07T09:52:12.205Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m User capabilities used for integration object: {"browserName":"chrome","browserVersion":"latest","bstack:options":{"os":"Windows","osVersion":"11","local":"false","wdioService":"9.19.2","testhubBuildUuid":"vpqeelustmetsp39yd7b66i9cyfgxx7gvpccmdfw","buildProductMap":{"observability":true,"accessibility":null,"percy":false,"automate":true,"app_automate":false}}}
+[90m2025-10-07T09:52:12.205Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Got osVersion from user bstack options
+[90m2025-10-07T09:52:12.205Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Added data to request queue. Queue length = 1
+[90m2025-10-07T09:52:14.206Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Sending data from request queue. Data length = 1, Queue length after removal = 0
+[90m2025-10-07T09:52:14.207Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m calling callback with kind INTERVAL_QUEUE
+[90m2025-10-07T09:52:14.207Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m callback: called with events 1
+[90m2025-10-07T09:52:14.921Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m [BATCH_DATA] Success response: {"success":true}
+[90m2025-10-07T09:52:14.921Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m callback: marking events success 1
+[90m2025-10-07T09:52:15.280Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Added data to request queue. Queue length = 1
+[90m2025-10-07T09:52:15.480Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Added data to request queue. Queue length = 2
+[90m2025-10-07T09:52:16.207Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Sending data from request queue. Data length = 2, Queue length after removal = 0
+[90m2025-10-07T09:52:16.207Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m calling callback with kind INTERVAL_QUEUE
+[90m2025-10-07T09:52:16.207Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m callback: called with events 2
+[90m2025-10-07T09:52:16.479Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m [BATCH_DATA] Success response: {"success":true}
+[90m2025-10-07T09:52:16.480Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m callback: marking events success 2
+[90m2025-10-07T09:52:16.693Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Added data to request queue. Queue length = 1
+[90m2025-10-07T09:52:16.812Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Added data to request queue. Queue length = 2
+[90m2025-10-07T09:52:17.049Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Added data to request queue. Queue length = 3
+[90m2025-10-07T09:52:17.313Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Added data to request queue. Queue length = 4
+[90m2025-10-07T09:52:17.454Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Added data to request queue. Queue length = 5
+[90m2025-10-07T09:52:17.581Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Added data to request queue. Queue length = 6
+[90m2025-10-07T09:52:18.207Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Sending data from request queue. Data length = 6, Queue length after removal = 0
+[90m2025-10-07T09:52:18.208Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m calling callback with kind INTERVAL_QUEUE
+[90m2025-10-07T09:52:18.208Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m callback: called with events 6
+[90m2025-10-07T09:52:18.411Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Added data to request queue. Queue length = 1
+[90m2025-10-07T09:52:18.488Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m [BATCH_DATA] Success response: {"success":true}
+[90m2025-10-07T09:52:18.489Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m callback: marking events success 6
+[90m2025-10-07T09:52:18.833Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Added data to request queue. Queue length = 2
+[90m2025-10-07T09:52:18.967Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Added data to request queue. Queue length = 3
+[90m2025-10-07T09:52:18.968Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Accessibility after test hook. Before sending test stop event
+[90m2025-10-07T09:52:18.969Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Driver capabilities used for integration object: {"acceptInsecureCerts":false,"browserName":"chrome","browserVersion":"141.0.7390.55","chrome":{"chromedriverVersion":"141.0.7390.54 (b95610d5c4a562d9cd834bc0a098d3316e2f533f-refs/branch-heads/7390@{#2013})","userDataDir":"C:\\Windows\\proxy\\scoped_dir10212_1109929086"},"fedcm:accounts":true,"goog:chromeOptions":{"debuggerAddress":"localhost:7826"},"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true,"webdriver.remote.sessionid":"3ca32f9b8d4ab77b99ae1f8daf13877a09594012"}
+[90m2025-10-07T09:52:18.969Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m User capabilities used for integration object: {"browserName":"chrome","browserVersion":"latest","bstack:options":{"os":"Windows","osVersion":"11","local":"false","wdioService":"9.19.2","testhubBuildUuid":"vpqeelustmetsp39yd7b66i9cyfgxx7gvpccmdfw","buildProductMap":{"observability":true,"accessibility":null,"percy":false,"automate":true,"app_automate":false}}}
+[90m2025-10-07T09:52:18.969Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Got osVersion from user bstack options
+[90m2025-10-07T09:52:18.969Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Added data to request queue. Queue length = 4
+[90m2025-10-07T09:52:18.973Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Update job with sessionId 3ca32f9b8d4ab77b99ae1f8daf13877a09594012
+[90m2025-10-07T09:52:18.973Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Updating Browserstack session at https://api.browserstack.com/automate/sessions/3ca32f9b8d4ab77b99ae1f8daf13877a09594012.json with request body: 
+[90m2025-10-07T09:52:19.574Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m teardown started
+[90m2025-10-07T09:52:19.574Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m shutdown started
+[90m2025-10-07T09:52:19.574Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Shutting down request queue
+[90m2025-10-07T09:52:19.574Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m calling callback with kind SHUTDOWN_QUEUE
+[90m2025-10-07T09:52:19.574Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m callback: called with events 4
+[90m2025-10-07T09:52:19.887Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m [BATCH_DATA] Success response: {"success":true}
+[90m2025-10-07T09:52:19.887Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m callback: marking events success 4
+[90m2025-10-07T09:52:19.887Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m shutdown ended
+[90m2025-10-07T09:52:19.887Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m teardown ended
+[90m2025-10-07T09:52:21.459Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Added data to request queue. Queue length = 1
+[90m2025-10-07T09:52:21.459Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Force request-queue shutdown, as test run event is received after teardown
+[90m2025-10-07T09:52:21.459Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Sending data from request queue. Data length = 1, Queue length after removal = 0
+[90m2025-10-07T09:52:21.459Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m calling callback with kind INTERVAL_QUEUE
+[90m2025-10-07T09:52:21.459Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m callback: called with events 1
+[90m2025-10-07T09:52:21.588Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Inside OnComplete hook..
+[90m2025-10-07T09:52:21.589Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Sending stop launch event
+[90m2025-10-07T09:52:22.437Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m [STOP_BUILD] Success response: 
+[90m2025-10-07T09:52:22.441Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m BrowserStack service run ended for id: e9c3d226-27f9-4abc-b9c2-dcb4f72a15d8 testhub id: vpqeelustmetsp39yd7b66i9cyfgxx7gvpccmdfw
+[90m2025-10-07T09:52:22.442Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Reading worker file worker-data-33662.json
+[90m2025-10-07T09:52:22.446Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Sending SDK event with data {
+  userName: '[REDACTED]',
+  accessKey: '[REDACTED]',
+  event_type: 'SDKTestSuccessful',
+  detectedFramework: 'WebdriverIO-mocha',
+  event_properties: {
+    sdkRunId: 'e9c3d226-27f9-4abc-b9c2-dcb4f72a15d8',
+    testhub_uuid: 'vpqeelustmetsp39yd7b66i9cyfgxx7gvpccmdfw',
+    language_framework: 'WebdriverIO_mocha',
+    referrer: 'WebdriverIO-mocha/9.19.2',
+    language: 'WebdriverIO',
+    languageVersion: 'v22.19.0',
+    buildName: 'undefined',
+    buildIdentifier: 'undefined',
+    os: 'Darwin',
+    hostname: 'ManishaSardar-G99PW69NG0',
+    productMap: {
+      observability: true,
+      accessibility: null,
+      percy: false,
+      automate: true,
+      app_automate: false
+    },
+    product: [ 'observability', 'automate' ],
+    framework: 'mocha',
+    productUsage: {
+      testObservability: {
+        enabled: true,
+        manuallySet: false,
+        buildHashedId: 'vpqeelustmetsp39yd7b66i9cyfgxx7gvpccmdfw',
+        events: {
+          buildEvents: {
+            started: { isTriggered: true, status: 'success', error: undefined },
+            finished: { isTriggered: true, status: 'success', error: undefined }
+          },
+          testEvents: {
+            started: { triggeredCount: 1, sentCount: 1, failedCount: 0 },
+            finished: { triggeredCount: 1, sentCount: 1, failedCount: 0 },
+            passed: { triggeredCount: 1, sentCount: 1, failedCount: 0 }
+          },
+          hookEvents: {
+            started: { triggeredCount: 0, sentCount: 0, failedCount: 0 },
+            finished: { triggeredCount: 0, sentCount: 0, failedCount: 0 }
+          },
+          logEvents: {
+            triggeredCount: 11,
+            sentCount: 11,
+            failedCount: 0,
+            http: { triggeredCount: 11, sentCount: 11, failedCount: 0 }
+          },
+          cbtSessionEvents: { triggeredCount: 0, sentCount: 0, failedCount: 0 }
+        }
+      }
+    }
+  }
+}
+[90m2025-10-07T09:52:22.874Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Funnel Event Response: "{\"message\":\"SDK Event recorded successfully\"}"
+[90m2025-10-07T09:52:22.874Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Funnel event success
+[90m2025-10-07T09:52:24.030Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Upload response: {
+  "status": "success",
+  "message": "Logs upload successful in file - logs.gz"
+}
+[90m2025-10-07T09:52:24.031Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Response - {
+  status: 'success',
+  message: 'Logs upload successful in file - logs.gz'
+}
+[90m2025-10-07T09:52:25.733Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Successfully uploaded performance events Bravo
